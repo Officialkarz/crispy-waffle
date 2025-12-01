@@ -46,3 +46,6 @@
 
 ## Update dc9234
 - Improved dc9234
+
+## Update fa22f6
+- Improved fa22f6
